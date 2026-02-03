@@ -1,0 +1,23 @@
+body{
+    background-color:rgb(27, 27, 27);
+}
+
+.display-4, .lead{
+    color:white;
+}
+
+#contact{
+    margin-top:20px;
+}
+
+#home{
+    margin-top:80px;
+}
+.col-md-4{
+    padding-bottom:30px;
+}
+
+#education{
+    padding-bottom:50px;
+    padding-top:20px;
+}
